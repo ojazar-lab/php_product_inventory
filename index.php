@@ -275,7 +275,7 @@ function invalid(?string $field, array $errors): string
                 </div>
                 <p class="text-muted small mt-3 mb-0">
                     <!-- Placeholder note for repository URL -->
-                    GitHub repo: https://github.com/your-username/php-product-inventory
+                    GitHub repo: 
                 </p>
             </div>
         </div>
